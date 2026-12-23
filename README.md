@@ -1,6 +1,7 @@
 # Open-source microcode for Broadcom D11 rev 130
 
-Clean-room firmware for both MAC cores of Broadcom D11 rev 130 (802.11ax):
+Open-source firmware written from scratch for both MAC cores of Broadcom
+D11 rev 130 (802.11ax):
 - `src/psm.S` — main PSM (2763 insns, 22104 B)
 - `src/psmx.S` — PSMx (81 insns, 648 B)
 - `tools/psmasm.py` — assembler / disassembler
